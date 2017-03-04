@@ -1,4 +1,5 @@
-Adds a command to the byMarc menu to rename project folders to be the same as the project name. 
+Automatically rename a project folder to be the same as the project name. 
+
 Visual Studio allows developers to specify a folder during the creation of a new project process. Once the project is created, the IDE allows the project name to be changed. This project name or title is represented by the .csproj or .vbproj filenames.  
 
 The example below shows a project URL that has a project name/title different than the folder:  
